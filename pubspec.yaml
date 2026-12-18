@@ -1,0 +1,39 @@
+name: memory_jin
+description: "추억앨범 - 핸드폰 사진정리 앱"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 상태 관리 (ChangeNotifier 주입용)
+  provider: ^6.1.2
+
+  # 갤러리 사진 읽기 / 저장 / 삭제
+  photo_manager: ^3.6.0
+  photo_manager_image_provider: ^2.2.0
+
+  # 카메라 촬영 (시스템 카메라 앱 호출)
+  image_picker: ^1.1.2
+
+  # 알림 (WorkManager 미사용, AlarmManager 기반)
+  flutter_local_notifications: ^19.0.0
+  timezone: ^0.10.0
+
+  # 휴대폰 내부 저장 (앨범, 즐겨찾기, 설정)
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 리소스 축소(shrinkResources) 시 알림 아이콘이 지워지지 않도록 보존 -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_stat_heart,@mipmap/ic_launcher,@mipmap/ic_launcher_foreground,@mipmap/launch_heart" />
